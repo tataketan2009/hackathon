@@ -18,3 +18,19 @@ Confirmation modals
 Last updated dates
 Expandable FAQ sections
 Floating contact button
+
+
+Run your website for free
+(with these 6 tools)
+
+GitHub
+
+Vercel / Netlify
+
+Supabase / MongoDB
+
+Umami / Plausible
+
+Resend / MailerSend
+
+Tally
